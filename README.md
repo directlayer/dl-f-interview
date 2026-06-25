@@ -17,84 +17,55 @@ exercise. Depth and judgement beat breadth.
 
 ## Agenda
 
-We have **~75 minutes** together: a hands-on build (~30 min), a detail-view
-prototype (~30 min), open questions (~10 min), and your questions (~5 min).
-Nothing after the build needs production code — it's about your thinking. Skim
-the agenda first, then set up from [**The repo**](#the-repo) further down.
+We have **~75 minutes**: a hands-on build (~30 min), a detail-view prototype
+(~30 min), open questions (~10 min), and your questions (~5 min). Nothing after
+the build needs production code — it's about your thinking. Skim this, then set
+up from [**The repo**](#the-repo) below.
 
-**Part 1 · Hands-on build (~30 min)**
+### Part 1 · Hands-on build (~30 min)
 
-1. **Read the codebase — out loud.** Build a mental model: what's here and how
-   data flows.
-2. **Quick audit & fix.** Say what you'd check and why, then fix what you find.
-3. **Surface the AI match score — on every card.** Show the AI score on *all*
-   result cards.
-
-**Part 2 · Detail-view prototype (~30 min)** (no code required)
-
-4. **Property detail view — idea → prototype.** Run a real (if compressed)
-   process and land on a shareable prototype proposal you'd bring to the team.
-
-**Wrap-up (~15 min)**
-
-5. **Open questions (~10 min).** Tooling & design system, other property types,
-   performance, production confidence, usage insight — plus a quick reflection on
-   what you'd prioritise, trade off, and tackle next.
-6. **Your questions (~5 min).** Your turn — ask us anything.
-
-The rest of this section expands each step.
-
-### Part 1 · The hands-on build (~30 min)
-
-What we'd like you to do, hands-on:
-
-1. **Read the codebase — out loud.** Walk us through the project: what's here,
-   how data flows, how the search works, where the AI Scoring API fits. We care
-   how you build a mental model.
-2. **Quick audit & fix.** Tell us **what you'd check** and why, then **fix what
-   you find** — how you reason about quality, correctness, performance and UX
-   matters more than the count.
+1. **Read the codebase — out loud.** Walk us through what's here, how data flows,
+   how search works, and where the AI Scoring API fits. We care how you build a
+   mental model.
+2. **Quick audit & fix.** Tell us what you'd check and why, then fix what you
+   find — quality, correctness, performance, UX. How you reason matters more than
+   the count.
 3. **Surface the AI match score — on every card.** Show the AI score on **all**
    result cards.
 
-### Part 2 · Property detail view — idea → prototype (~30 min)
+### Part 2 · Detail-view prototype (~30 min)
 
-No production code required from here on. Prototype however you like (Figma, a
-rough coded sketch, a whiteboard) or just talk us through it.
+How would you build a **property detail view**? This is about your **process**:
+what matters to you, how you approach it, what you'd include and why — landing on
+a **prototype proposal** (Figma, code, or whatever lets you think best) you'd
+share with the team for feedback. Prototype however you like, or just talk us
+through it; treat us as that team.
 
-How would you build a **property detail view**? This part is about your
-**process**: what's important to you, how you approach it, what you'd include and
-why — ideally landing on a **prototype proposal** (in **Figma**, in **code**, or
-whatever lets you think best) of the kind you'd **share with the team to gather
-feedback**. Walk us through your decisions and trade-offs; treat us as that team.
+A strong detail view lets a user grasp a property in a **clean, legible and
+engaging** way — the **key facts** to ask their own questions — and helps them
+**organise their search** without losing time. How would you fit sections like
+**Documents**, **Around** (neighbourhood), an **activity feed**, and **any AI
+feature** that makes sense?
 
-A strong detail view lets a user quickly understand a property in a **clean,
-legible and engaging** way — the **key facts** (enough to ask their own questions
-and form assumptions) — and helps them **organise their search** so they don't
-lose time. At a high level, how would you fit sections like **Documents**,
-**Around** (neighbourhood), an **activity feed**, and **any AI feature** that
-makes sense?
+### Part 3 · Open questions (~10 min)
 
-### Open questions (~10 min)
-
-- **Tooling, design system & team workflow.** How would you set up the tools, the
-  **design system and shared components** so the whole team can quickly prototype
-  and co-create user flows together — and translate them smoothly into
-  **consistent** production code?
+- **Tooling, design system & team workflow.** How would you set up the tools,
+  design system and shared components so the whole team can prototype and
+  co-create flows together — and translate them into **consistent** production
+  code?
 - **Other property types.** We've shown **flats**, but the catalogue has offices,
-  retail, parking, land… Is that a problem for your approach? How would you handle
-  it?
+  retail, parking, land… Is that a problem for your approach?
 - **Performance.** How do you keep the surface fast as it grows?
-- **Production confidence & consistency.** How do you ship to production with
-  consistency and no regressions?
-- **Usage & insight.** How do you track usage, so we learn what works, what
-  doesn't, and improve the UI from real signal?
+- **Production confidence & consistency.** How do you ship with consistency and
+  no regressions?
+- **Usage & insight.** How do you track usage, so we learn what works and improve
+  the UI from real signal?
 - *(One more — your interviewer will add it live.)*
 
-To wrap up, a quick **reflection**: what you'd prioritise or trade off, what
-you'd tackle next, and what you'd do differently.
+To wrap up, a quick **reflection**: what you'd prioritise or trade off, tackle
+next, and do differently.
 
-### Your questions (~5 min)
+### Part 4 · Your questions (~5 min)
 
 Your turn — ask us anything about the role, the team, the product, or how we work.
 

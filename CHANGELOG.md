@@ -4,6 +4,12 @@ All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/) and the
 project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.4.1] - 2026-06-25
+
+### Changed
+- Improved README agenda legibility: each session part is now described once,
+  under parallel Part 1–4 headers (removed the duplicate outline).
+
 ## [0.4.0] - 2026-06-25
 
 ### Added
