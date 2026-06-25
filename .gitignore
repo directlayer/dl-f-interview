@@ -12,6 +12,11 @@ dist
 dist-ssr
 *.local
 
+# Environment files — keep only the committed template
+.env
+.env.*
+!.env.example
+
 # Local scratch / handoff bundles
 tmp
 
@@ -28,3 +33,6 @@ tmp
 *.njsproj
 *.sln
 *.sw?
+
+# Interviewer-only material (reference solution) — never ship to candidates
+/solution/

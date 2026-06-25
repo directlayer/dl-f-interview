@@ -10,6 +10,10 @@ export default defineConfig({
     hmr: {
       overlay: false,
     },
+    proxy: {
+      // Forward evaluation API calls to the Express server (npm run server).
+      "/api": "http://localhost:3001",
+    },
   },
   plugins: [react()],
   resolve: {

@@ -1,0 +1,1602 @@
+{
+  "brief": {
+    "summary": "~75 m² flat, 2+ bedrooms, a small balcony, ideally wooden floor, ideally top floor with lift, anywhere close to metro line 1.",
+    "criteria": [
+      {
+        "key": "surface_m2",
+        "label": "≈75 m²",
+        "weight": "must"
+      },
+      {
+        "key": "bedrooms",
+        "label": "2+ bedrooms",
+        "weight": "must"
+      },
+      {
+        "key": "balcony",
+        "label": "Small balcony",
+        "weight": "nice-to-have"
+      },
+      {
+        "key": "wooden_floor",
+        "label": "Wooden floor",
+        "weight": "nice-to-have"
+      },
+      {
+        "key": "top_floor_lift",
+        "label": "Top floor with lift",
+        "weight": "nice-to-have"
+      },
+      {
+        "key": "metro_line_1",
+        "label": "Close to metro line 1",
+        "weight": "important"
+      }
+    ]
+  },
+  "generatedAt": "2026-06-25",
+  "count": 100,
+  "evaluations": {
+    "845c3657-0703-4999-9817-73489e4033e9": {
+      "objectID": "845c3657-0703-4999-9817-73489e4033e9",
+      "score": 55,
+      "summary": "Generous 87 m² with balcony, lift and a near-top floor, but only one bedroom and 2.4 km from line 1.",
+      "pros": [
+        "Balcony and lift both confirmed",
+        "8th of 9 floors — almost top",
+        "Comfortable 87 m²"
+      ],
+      "cons": [
+        "Only 1 bedroom listed (brief wants 2+)",
+        "≈2.4 km from the nearest M1 (Les Sablons)"
+      ],
+      "unknowns": [
+        "Floor material not stated",
+        "Whether the 3rd room converts to a 2nd bedroom"
+      ]
+    },
+    "61162fa6-8ab4-4959-8075-5b333635c176": {
+      "objectID": "61162fa6-8ab4-4959-8075-5b333635c176",
+      "score": 30,
+      "summary": "Compact 45 m² rental, no lift, ~1.6 km from line 1 with an unconfirmed layout.",
+      "pros": [
+        "Low first floor, easy access"
+      ],
+      "cons": [
+        "Only 45 m² vs the 75 m² target",
+        "No lift in the building",
+        "≈1.6 km from M1 (Palais Royal)"
+      ],
+      "unknowns": [
+        "Bedroom count not listed",
+        "Balcony and floor type not specified"
+      ]
+    },
+    "8025fc2d-ed4d-4e25-abf0-608c9cced200": {
+      "objectID": "8025fc2d-ed4d-4e25-abf0-608c9cced200",
+      "score": 32,
+      "summary": "Small 50 m² flat on the 3rd floor without a lift, a fair walk from line 1.",
+      "pros": [
+        "Central arrondissement"
+      ],
+      "cons": [
+        "50 m² is well under target",
+        "No lift for a 3rd-floor unit",
+        "≈1.9 km from M1 (Tuileries)"
+      ],
+      "unknowns": [
+        "Bedrooms, balcony and floor type all unlisted"
+      ]
+    },
+    "c0a8df42-5245-4915-a43d-45537ad99c2b": {
+      "objectID": "c0a8df42-5245-4915-a43d-45537ad99c2b",
+      "score": 28,
+      "summary": "Very large 236 m² unit — far above the brief's size and likely budget, layout unconfirmed.",
+      "pros": [
+        "Prime central location"
+      ],
+      "cons": [
+        "236 m² is roughly 3× the 75 m² target",
+        "No lift listed",
+        "≈1.6 km from M1 (Louvre-Rivoli)"
+      ],
+      "unknowns": [
+        "Bedroom count, balcony and floor type unknown"
+      ]
+    },
+    "cd9fab84-0202-4a9a-8d51-6f6a1aaafcbc": {
+      "objectID": "cd9fab84-0202-4a9a-8d51-6f6a1aaafcbc",
+      "score": 27,
+      "summary": "Modest 49 m² on the 1st floor, no lift, and 2.4 km from line 1.",
+      "pros": [
+        "Easy first-floor access"
+      ],
+      "cons": [
+        "49 m² well below target",
+        "No lift",
+        "≈2.4 km from M1 (Porte de Vincennes)"
+      ],
+      "unknowns": [
+        "Bedrooms, balcony, floor type not provided"
+      ]
+    },
+    "c7c79e37-58e1-492b-bab3-7b70754b0034": {
+      "objectID": "c7c79e37-58e1-492b-bab3-7b70754b0034",
+      "score": 38,
+      "summary": "Roomy 87 m² in a central spot, but the layout is unconfirmed and it sits 2.4 km from line 1.",
+      "pros": [
+        "87 m² gives flexible space"
+      ],
+      "cons": [
+        "≈2.4 km from M1 (Bastille)",
+        "Bigger than the 75 m² target"
+      ],
+      "unknowns": [
+        "Bedroom count not listed",
+        "Lift, balcony and floor type unknown"
+      ]
+    },
+    "c7522b3f-7462-4054-acc7-eebd5e1519bc": {
+      "objectID": "c7522b3f-7462-4054-acc7-eebd5e1519bc",
+      "score": 30,
+      "summary": "A 45 m² rental on the 1st floor with no lift, ~1.6 km from line 1.",
+      "pros": [
+        "Available to rent now"
+      ],
+      "cons": [
+        "45 m² is far below target",
+        "No lift",
+        "≈1.6 km from M1 (Palais Royal)"
+      ],
+      "unknowns": [
+        "Bedrooms, balcony and floor type not stated"
+      ]
+    },
+    "fd41cfa6-81f0-4e0f-bf38-5f25776e0ad9": {
+      "objectID": "fd41cfa6-81f0-4e0f-bf38-5f25776e0ad9",
+      "score": 50,
+      "summary": "Right on line 1 (≈200 m) but at 138 m² it is nearly double the target size.",
+      "pros": [
+        "≈200 m from M1 (Étoile) — excellent",
+        "4th floor"
+      ],
+      "cons": [
+        "138 m² far exceeds the 75 m² brief",
+        "Likely premium pricing for the size"
+      ],
+      "unknowns": [
+        "Bedroom count, lift, balcony and floor type unknown"
+      ]
+    },
+    "eb8b8043-e2e5-4ffd-b37b-56c7090ce3db": {
+      "objectID": "eb8b8043-e2e5-4ffd-b37b-56c7090ce3db",
+      "score": 40,
+      "summary": "Tiny 41 m² but practically on line 1 (≈210 m from Argentine).",
+      "pros": [
+        "≈210 m from M1 (Argentine) — superb access"
+      ],
+      "cons": [
+        "41 m² is roughly half the target",
+        "Unlikely to hold two bedrooms"
+      ],
+      "unknowns": [
+        "Bedrooms, lift, balcony and floor type not listed"
+      ]
+    },
+    "ea1eb35c-d3b4-4041-99c1-858cb12b407b": {
+      "objectID": "ea1eb35c-d3b4-4041-99c1-858cb12b407b",
+      "score": 52,
+      "summary": "Spacious 105 m² steps from line 1, though larger than the brief and layout unknown.",
+      "pros": [
+        "≈210 m from M1 (Argentine)",
+        "Generous 105 m²"
+      ],
+      "cons": [
+        "105 m² is above the 75 m² target"
+      ],
+      "unknowns": [
+        "Bedroom count, lift, balcony and floor type unknown"
+      ]
+    },
+    "62a2bf5d-ad15-4ac4-a9ff-4f76fb263bbc": {
+      "objectID": "62a2bf5d-ad15-4ac4-a9ff-4f76fb263bbc",
+      "score": 20,
+      "summary": "Exceptional 284 m² residence — far beyond the brief on size and distance from line 1.",
+      "pros": [
+        "Trophy-sized floor area"
+      ],
+      "cons": [
+        "284 m² is ~4× target",
+        "≈2.5 km from M1 (Bastille)"
+      ],
+      "unknowns": [
+        "Layout, lift, balcony and floor type unknown"
+      ]
+    },
+    "e7ea9e0f-ddc9-4ab2-be39-ed9ab079b66f": {
+      "objectID": "e7ea9e0f-ddc9-4ab2-be39-ed9ab079b66f",
+      "score": 6,
+      "summary": "A 2 m² record — almost certainly a parking space or cellar, not a flat.",
+      "pros": [],
+      "cons": [
+        "2 m² cannot be a residence",
+        "Does not meet any brief criterion"
+      ],
+      "unknowns": [
+        "What this listing actually is"
+      ]
+    },
+    "dd9c443c-3732-43bc-81c2-be9463d8252d": {
+      "objectID": "dd9c443c-3732-43bc-81c2-be9463d8252d",
+      "score": 6,
+      "summary": "Another 2 m² entry; not a habitable flat for this search.",
+      "pros": [],
+      "cons": [
+        "2 m² is not a dwelling",
+        "Fails every brief requirement"
+      ],
+      "unknowns": [
+        "Actual nature of the listing"
+      ]
+    },
+    "a8d6dee8-934d-4392-9f90-2929271c28b8": {
+      "objectID": "a8d6dee8-934d-4392-9f90-2929271c28b8",
+      "score": 25,
+      "summary": "A 35 m² studio-sized unit on the 2nd floor, 2 km from line 1.",
+      "pros": [
+        "Central district"
+      ],
+      "cons": [
+        "35 m² far below target",
+        "Too small for 2 bedrooms",
+        "≈2 km from M1 (Gare de Lyon)"
+      ],
+      "unknowns": [
+        "Lift, balcony and floor type not listed"
+      ]
+    },
+    "a4bb8081-e1c7-4382-b285-d1d8028ba78f": {
+      "objectID": "a4bb8081-e1c7-4382-b285-d1d8028ba78f",
+      "score": 50,
+      "summary": "Right-sized at 77 m² but the layout is unconfirmed and it's 2 km from line 1.",
+      "pros": [
+        "77 m² matches the ~75 m² target almost exactly"
+      ],
+      "cons": [
+        "≈2 km from M1 (Gare de Lyon)",
+        "Only the 1st floor"
+      ],
+      "unknowns": [
+        "Bedroom count not listed",
+        "Lift, balcony and floor type unknown"
+      ]
+    },
+    "9d6b3b7a-0a40-4b9b-bddd-4763857fa1ad": {
+      "objectID": "9d6b3b7a-0a40-4b9b-bddd-4763857fa1ad",
+      "score": 25,
+      "summary": "Small 35 m² flat on the 2nd floor, a 2 km walk from line 1.",
+      "pros": [
+        "Central arrondissement"
+      ],
+      "cons": [
+        "35 m² is half the target",
+        "No room for 2 bedrooms",
+        "≈2 km from M1 (Gare de Lyon)"
+      ],
+      "unknowns": [
+        "Lift, balcony and floor type not provided"
+      ]
+    },
+    "9cf108ce-f3a6-454e-819e-7952e8e4647c": {
+      "objectID": "9cf108ce-f3a6-454e-819e-7952e8e4647c",
+      "score": 50,
+      "summary": "On-target 77 m² but only 1st floor and 2 km from line 1, layout unclear.",
+      "pros": [
+        "77 m² is right on the size brief"
+      ],
+      "cons": [
+        "≈2 km from M1 (Gare de Lyon)",
+        "Ground-adjacent 1st floor"
+      ],
+      "unknowns": [
+        "Bedrooms, lift, balcony and floor type unknown"
+      ]
+    },
+    "8c98fa83-d457-4e55-aac4-a6e13d406737": {
+      "objectID": "8c98fa83-d457-4e55-aac4-a6e13d406737",
+      "score": 35,
+      "summary": "Large 114 m² flat, well over target and 2 km from line 1.",
+      "pros": [
+        "Plenty of space at 114 m²"
+      ],
+      "cons": [
+        "114 m² exceeds the 75 m² brief",
+        "≈2 km from M1 (Gare de Lyon)"
+      ],
+      "unknowns": [
+        "Bedrooms, lift, balcony and floor type unknown"
+      ]
+    },
+    "7ada5bae-c42a-4fbd-875c-6a42cbd97e1f": {
+      "objectID": "7ada5bae-c42a-4fbd-875c-6a42cbd97e1f",
+      "score": 35,
+      "summary": "Another 114 m² unit — comfortable but oversized and 2 km from line 1.",
+      "pros": [
+        "Spacious 114 m²"
+      ],
+      "cons": [
+        "Above the size target",
+        "≈2 km from M1 (Gare de Lyon)"
+      ],
+      "unknowns": [
+        "Layout, lift, balcony and floor type unknown"
+      ]
+    },
+    "c88fdbd3-ae4d-46c1-8f59-3889238eff67": {
+      "objectID": "c88fdbd3-ae4d-46c1-8f59-3889238eff67",
+      "score": 45,
+      "summary": "A 91 m² 4th-floor rental, a touch large and ~1.5 km from line 1.",
+      "pros": [
+        "91 m² is comfortable",
+        "4th floor, likely good light"
+      ],
+      "cons": [
+        "Larger than the 75 m² target",
+        "≈1.5 km from M1 (Étoile)"
+      ],
+      "unknowns": [
+        "Bedrooms, lift, balcony and floor type not listed"
+      ]
+    },
+    "ceb59b43-d025-4dee-8a13-b67f5d773d10": {
+      "objectID": "ceb59b43-d025-4dee-8a13-b67f5d773d10",
+      "score": 18,
+      "summary": "A 290 m² rental — vastly oversized for the brief and far from line 1.",
+      "pros": [
+        "Grand proportions"
+      ],
+      "cons": [
+        "290 m² is far beyond target",
+        "≈2.9 km from M1 (Hôtel de Ville)"
+      ],
+      "unknowns": [
+        "Layout, lift, balcony and floor type unknown"
+      ]
+    },
+    "c9c5abbe-6912-4bd3-9217-6043c365b018": {
+      "objectID": "c9c5abbe-6912-4bd3-9217-6043c365b018",
+      "score": 30,
+      "summary": "Small 38 m² one-bedroom rental on the 2nd floor, 2.4 km from line 1.",
+      "pros": [
+        "Defined 1-bedroom layout"
+      ],
+      "cons": [
+        "Only 1 bedroom and 38 m²",
+        "≈2.4 km from M1 (Châtelet)"
+      ],
+      "unknowns": [
+        "Lift, balcony and floor type not listed"
+      ]
+    },
+    "fe5553ae-b6ac-4932-9af6-e4570a1585f2": {
+      "objectID": "fe5553ae-b6ac-4932-9af6-e4570a1585f2",
+      "score": 50,
+      "summary": "Three bedrooms with a lift on a high floor, but 93 m² and a long 4 km from line 1.",
+      "pros": [
+        "3 bedrooms exceed the minimum",
+        "Lift, 5th floor",
+        "Comfortable 93 m²"
+      ],
+      "cons": [
+        "≈4 km from M1 (Concorde) — well outside the brief",
+        "Larger than 75 m²"
+      ],
+      "unknowns": [
+        "Balcony and floor type not stated"
+      ]
+    },
+    "2c61d349-871a-4ff1-b6e2-f1b8caf4e1a8": {
+      "objectID": "2c61d349-871a-4ff1-b6e2-f1b8caf4e1a8",
+      "score": 42,
+      "summary": "Two bedrooms and a terrace, but ground floor, no lift, oversized and far from line 1.",
+      "pros": [
+        "2 bedrooms",
+        "Terrace (outdoor space)"
+      ],
+      "cons": [
+        "Ground floor — opposite of the top-floor wish",
+        "No lift",
+        "≈3.6 km from M1, and 114 m² over target"
+      ],
+      "unknowns": [
+        "Floor material not stated"
+      ]
+    },
+    "902d8410-23b8-4ac9-b88a-c5c03d076b97": {
+      "objectID": "902d8410-23b8-4ac9-b88a-c5c03d076b97",
+      "score": 38,
+      "summary": "A top-floor 45 m² one-bed; appealing position but small and 3.4 km from line 1.",
+      "pros": [
+        "Top floor (last)",
+        "1-bedroom layout"
+      ],
+      "cons": [
+        "Only 45 m² and 1 bedroom",
+        "≈3.4 km from M1 (Châtelet)"
+      ],
+      "unknowns": [
+        "Lift not confirmed for a top-floor unit",
+        "Floor type and balcony unknown"
+      ]
+    },
+    "6c13ee58-b45c-485b-9baf-db09ee7deb1e": {
+      "objectID": "6c13ee58-b45c-485b-9baf-db09ee7deb1e",
+      "score": 62,
+      "summary": "Spot-on 76 m² two-bed with a lift — only its 3.8 km distance from line 1 holds it back.",
+      "pros": [
+        "76 m² matches the target",
+        "2 bedrooms",
+        "Lift in the building"
+      ],
+      "cons": [
+        "≈3.8 km from M1 (Gare de Lyon)",
+        "Only the 1st floor"
+      ],
+      "unknowns": [
+        "Balcony and floor type not listed"
+      ]
+    },
+    "4bfda219-c22c-46b3-a473-3b6cc4e35cee": {
+      "objectID": "4bfda219-c22c-46b3-a473-3b6cc4e35cee",
+      "score": 48,
+      "summary": "Large family flat (156 m², 3 bed, lift) but well over target size and 2.5 km from line 1.",
+      "pros": [
+        "3 bedrooms and a lift",
+        "Generous 156 m²"
+      ],
+      "cons": [
+        "More than double the 75 m² target",
+        "≈2.5 km from M1 (Porte Maillot)"
+      ],
+      "unknowns": [
+        "Balcony and floor type unknown"
+      ]
+    },
+    "43c2ce75-08be-4b68-a863-b7d87ad13c6c": {
+      "objectID": "43c2ce75-08be-4b68-a863-b7d87ad13c6c",
+      "score": 30,
+      "summary": "Compact 40 m² one-bed on the 3rd floor, 2.1 km from line 1.",
+      "pros": [
+        "3rd floor"
+      ],
+      "cons": [
+        "Only 40 m² and 1 bedroom",
+        "≈2.1 km from M1 (Concorde)"
+      ],
+      "unknowns": [
+        "Lift, balcony and floor type not listed"
+      ]
+    },
+    "167864d6-b8bc-46fe-9ee2-f86bbeeba4bd": {
+      "objectID": "167864d6-b8bc-46fe-9ee2-f86bbeeba4bd",
+      "score": 66,
+      "summary": "Two-bed with a lift, 279 m from line 1 — excellent location, just larger than the brief.",
+      "pros": [
+        "≈280 m from M1 (Saint-Paul)",
+        "2 bedrooms and a lift",
+        "5th floor with light"
+      ],
+      "cons": [
+        "109 m² is well above the 75 m² target"
+      ],
+      "unknowns": [
+        "Balcony and floor type not stated"
+      ]
+    },
+    "f60f3ff8-15c1-44e8-9e44-36857962cb68": {
+      "objectID": "f60f3ff8-15c1-44e8-9e44-36857962cb68",
+      "score": 92,
+      "summary": "Near-perfect: 77 m², 2 bedrooms, balcony, lift, top floor and 241 m from Bastille on line 1.",
+      "pros": [
+        "77 m² matches the target",
+        "2 bedrooms",
+        "Balcony and lift both confirmed",
+        "Top (last) floor",
+        "≈240 m from M1 (Bastille)"
+      ],
+      "cons": [],
+      "unknowns": [
+        "Floor material not stated (possibly parquet)"
+      ]
+    },
+    "f1ec6153-c4d0-47b4-8ddf-8ee321a7cc06": {
+      "objectID": "f1ec6153-c4d0-47b4-8ddf-8ee321a7cc06",
+      "score": 55,
+      "summary": "Two-bed with terrace and lift, but 92 m² and a distant 3.6 km from line 1.",
+      "pros": [
+        "2 bedrooms",
+        "Terrace and lift",
+        "Comfortable 92 m²"
+      ],
+      "cons": [
+        "≈3.6 km from M1 (Les Sablons)",
+        "Larger than target"
+      ],
+      "unknowns": [
+        "Exact floor and floor type unknown"
+      ]
+    },
+    "f107e8cd-06f5-4315-b443-47841956f844": {
+      "objectID": "f107e8cd-06f5-4315-b443-47841956f844",
+      "score": 26,
+      "summary": "Small 41 m² one-bed, no lift, far from line 1.",
+      "pros": [
+        "Central-ish district"
+      ],
+      "cons": [
+        "41 m² and 1 bedroom",
+        "No lift",
+        "≈3.4 km from M1 (Palais Royal)"
+      ],
+      "unknowns": [
+        "Balcony, floor and floor type not listed"
+      ]
+    },
+    "f0a80a3c-07bd-47a2-9166-b4983c92ee73": {
+      "objectID": "f0a80a3c-07bd-47a2-9166-b4983c92ee73",
+      "score": 78,
+      "summary": "Two-bed with balcony, lift and parquet near the top floor, ~1 km from line 1 — a bit snug at 57 m².",
+      "pros": [
+        "2 bedrooms",
+        "Balcony, lift and wooden floor all confirmed",
+        "5th of 6 floors — near top",
+        "≈1 km from M1 (Bastille)"
+      ],
+      "cons": [
+        "57 m² is below the 75 m² target"
+      ],
+      "unknowns": []
+    },
+    "ea742ac9-45a8-4ac8-90c4-4e629b33db44": {
+      "objectID": "ea742ac9-45a8-4ac8-90c4-4e629b33db44",
+      "score": 25,
+      "summary": "Tiny 27 m² one-bed with parquet, but no lift and 2.1 km from line 1.",
+      "pros": [
+        "Wooden floor confirmed"
+      ],
+      "cons": [
+        "Only 27 m²",
+        "1 bedroom, no lift",
+        "≈2.1 km from M1 (Saint-Paul)"
+      ],
+      "unknowns": [
+        "Balcony not listed"
+      ]
+    },
+    "e90d0435-10d4-4631-ba1c-d1bd36f0c766": {
+      "objectID": "e90d0435-10d4-4631-ba1c-d1bd36f0c766",
+      "score": 38,
+      "summary": "Small 44 m² one-bed close-ish to line 1 (~800 m) but no lift.",
+      "pros": [
+        "≈800 m from M1 (Louvre-Rivoli)"
+      ],
+      "cons": [
+        "Only 44 m² and 1 bedroom",
+        "No lift"
+      ],
+      "unknowns": [
+        "Balcony and floor type not stated"
+      ]
+    },
+    "e6a38d79-babf-45ab-934a-41d1b27d7ee2": {
+      "objectID": "e6a38d79-babf-45ab-934a-41d1b27d7ee2",
+      "score": 18,
+      "summary": "A 25 m² studio on the 2nd floor, 1.5 km from line 1.",
+      "pros": [
+        "Central location"
+      ],
+      "cons": [
+        "25 m² studio — no bedrooms",
+        "≈1.5 km from M1 (Louvre-Rivoli)"
+      ],
+      "unknowns": [
+        "Lift, balcony and floor type unknown"
+      ]
+    },
+    "e67d0257-7b2e-4276-88a0-02ea82d8c68c": {
+      "objectID": "e67d0257-7b2e-4276-88a0-02ea82d8c68c",
+      "score": 26,
+      "summary": "Small 37 m² one-bed with parquet near the top, but no lift and 2.9 km from line 1.",
+      "pros": [
+        "Wooden floor confirmed",
+        "4th of 5 floors"
+      ],
+      "cons": [
+        "Only 37 m² and 1 bedroom",
+        "No lift",
+        "≈2.9 km from M1 (Bastille)"
+      ],
+      "unknowns": [
+        "Balcony not listed"
+      ]
+    },
+    "dbb4bd23-e0bc-4cf7-be1f-b0a95467eafc": {
+      "objectID": "dbb4bd23-e0bc-4cf7-be1f-b0a95467eafc",
+      "score": 8,
+      "summary": "A 7 m² space — a maid's room or storage, not a viable flat.",
+      "pros": [],
+      "cons": [
+        "7 m² is not a dwelling for this brief"
+      ],
+      "unknowns": [
+        "Whether it is habitable at all"
+      ]
+    },
+    "d8e08614-db88-47b1-b83c-50b5e24e5f30": {
+      "objectID": "d8e08614-db88-47b1-b83c-50b5e24e5f30",
+      "score": 45,
+      "summary": "On-target 73 m² two-bed, but no lift and a very distant 8.4 km from line 1.",
+      "pros": [
+        "73 m² matches the size brief",
+        "2 bedrooms"
+      ],
+      "cons": [
+        "≈8.4 km from M1 — effectively outside the line-1 corridor",
+        "No lift"
+      ],
+      "unknowns": [
+        "Balcony and floor type not listed"
+      ]
+    },
+    "d3f044a6-da86-4b1c-ae27-b6427bb0bd30": {
+      "objectID": "d3f044a6-da86-4b1c-ae27-b6427bb0bd30",
+      "score": 70,
+      "summary": "A 67 m² two-bed with lift near Nation (line 1, ~1.5 km) — close on size and on the line.",
+      "pros": [
+        "2 bedrooms and a lift",
+        "3rd floor",
+        "≈1.5 km from M1 (Nation)"
+      ],
+      "cons": [
+        "67 m² is slightly under target"
+      ],
+      "unknowns": [
+        "Balcony and floor type not stated"
+      ]
+    },
+    "d1478a0f-792b-4c78-8c5d-701dc6965dca": {
+      "objectID": "d1478a0f-792b-4c78-8c5d-701dc6965dca",
+      "score": 15,
+      "summary": "A 14 m² top-floor studio with lift — far too small for the brief.",
+      "pros": [
+        "Lift and top floor"
+      ],
+      "cons": [
+        "14 m² studio, no bedrooms"
+      ],
+      "unknowns": [
+        "Balcony and floor type unknown"
+      ]
+    },
+    "a7a8482b-5da5-43a9-85ca-dcd172c94ba6": {
+      "objectID": "a7a8482b-5da5-43a9-85ca-dcd172c94ba6",
+      "score": 10,
+      "summary": "A 7 m² top-floor cell with lift; not a usable flat here.",
+      "pros": [
+        "Top floor with lift"
+      ],
+      "cons": [
+        "7 m² — not habitable for this brief"
+      ],
+      "unknowns": [
+        "Actual usable layout"
+      ]
+    },
+    "a52270b9-8dd9-4044-83ad-63c72078038a": {
+      "objectID": "a52270b9-8dd9-4044-83ad-63c72078038a",
+      "score": 74,
+      "summary": "Four bedrooms with balcony and lift, ~1.5 km from line 1 — slightly large but ticks most boxes.",
+      "pros": [
+        "4 bedrooms (well past the 2+ minimum)",
+        "Balcony and lift confirmed",
+        "4th of 6 floors",
+        "≈1.5 km from M1 (Porte de Vincennes)"
+      ],
+      "cons": [
+        "84 m² a little above target"
+      ],
+      "unknowns": [
+        "Floor type not stated"
+      ]
+    },
+    "9b17b299-dfc6-4286-ab62-ca558b6d3447": {
+      "objectID": "9b17b299-dfc6-4286-ab62-ca558b6d3447",
+      "score": 58,
+      "summary": "A 64 m² flat with lift and parquet ~1 km from line 1, but only one bedroom.",
+      "pros": [
+        "Lift and wooden floor confirmed",
+        "≈1 km from M1 (Palais Royal)",
+        "3rd floor"
+      ],
+      "cons": [
+        "Only 1 bedroom (brief wants 2+)",
+        "64 m² slightly under target"
+      ],
+      "unknowns": [
+        "Balcony not listed"
+      ]
+    },
+    "94ade8bf-71dd-4969-924f-6932842e44b6": {
+      "objectID": "94ade8bf-71dd-4969-924f-6932842e44b6",
+      "score": 50,
+      "summary": "Two bedrooms, terrace and lift close to line 1, but a vast 332 m² far beyond the brief.",
+      "pros": [
+        "2 bedrooms, terrace and lift",
+        "≈880 m from M1 (Hôtel de Ville)"
+      ],
+      "cons": [
+        "332 m² is ~4× the 75 m² target",
+        "Likely far above budget"
+      ],
+      "unknowns": [
+        "Floor type not stated"
+      ]
+    },
+    "900e96e2-f514-47e1-8a07-5da9e232df3e": {
+      "objectID": "900e96e2-f514-47e1-8a07-5da9e232df3e",
+      "score": 18,
+      "summary": "A 30 m² studio with balcony but no lift, 4.2 km from line 1.",
+      "pros": [
+        "Balcony"
+      ],
+      "cons": [
+        "30 m² studio — no bedrooms",
+        "No lift",
+        "≈4.2 km from M1 (Bastille)"
+      ],
+      "unknowns": [
+        "Floor type unknown"
+      ]
+    },
+    "8f7a2a4c-63fb-44e2-b714-bf277c0823e9": {
+      "objectID": "8f7a2a4c-63fb-44e2-b714-bf277c0823e9",
+      "score": 52,
+      "summary": "Three-bed with lift and parquet ~1.2 km from line 1, but 168 m² is well over the brief.",
+      "pros": [
+        "3 bedrooms, lift and wooden floor",
+        "≈1.2 km from M1 (Porte Maillot)",
+        "4th floor"
+      ],
+      "cons": [
+        "168 m² far exceeds the 75 m² target"
+      ],
+      "unknowns": [
+        "Balcony not listed"
+      ]
+    },
+    "8f5baf1d-9386-4b3a-af0b-8765f4cddd2a": {
+      "objectID": "8f5baf1d-9386-4b3a-af0b-8765f4cddd2a",
+      "score": 45,
+      "summary": "Three bedrooms in 60 m², but ground floor, no lift and 2.5 km from line 1.",
+      "pros": [
+        "3 bedrooms in a compact footprint"
+      ],
+      "cons": [
+        "Ground floor, no lift",
+        "≈2.5 km from M1 (F. Roosevelt)",
+        "60 m² under target"
+      ],
+      "unknowns": [
+        "Balcony and floor type not listed"
+      ]
+    },
+    "8c2d884f-c1d0-4730-81fe-10b09e8a07cb": {
+      "objectID": "8c2d884f-c1d0-4730-81fe-10b09e8a07cb",
+      "score": 8,
+      "summary": "A 9 m² top-floor unit — a storage room, not a flat for this search.",
+      "pros": [],
+      "cons": [
+        "9 m² is not habitable for the brief"
+      ],
+      "unknowns": [
+        "What the listing really is"
+      ]
+    },
+    "8a8e2cac-81aa-4615-9150-43da452e728d": {
+      "objectID": "8a8e2cac-81aa-4615-9150-43da452e728d",
+      "score": 60,
+      "summary": "On-target 73 m² two-bed with lift, but 3 km from line 1.",
+      "pros": [
+        "73 m² matches the brief",
+        "2 bedrooms and a lift",
+        "4th floor"
+      ],
+      "cons": [
+        "≈3 km from M1 (Tuileries)"
+      ],
+      "unknowns": [
+        "Balcony and floor type not stated"
+      ]
+    },
+    "88cf37f6-51f0-437f-b5a1-ad43f1367d84": {
+      "objectID": "88cf37f6-51f0-437f-b5a1-ad43f1367d84",
+      "score": 15,
+      "summary": "A 15 m² top-floor studio with lift — too small for the brief.",
+      "pros": [
+        "Top floor with lift"
+      ],
+      "cons": [
+        "15 m² studio, no bedrooms",
+        "≈3 km from M1 (Gare de Lyon)"
+      ],
+      "unknowns": [
+        "Balcony and floor type unknown"
+      ]
+    },
+    "87aed06c-f830-434e-9cd0-ac8b15cbe449": {
+      "objectID": "87aed06c-f830-434e-9cd0-ac8b15cbe449",
+      "score": 60,
+      "summary": "Top-floor three-bed with balcony and parquet, but no lift on the last floor and oversized.",
+      "pros": [
+        "3 bedrooms",
+        "Balcony and wooden floor confirmed",
+        "Top (last) floor",
+        "≈1.7 km from M1 (Concorde)"
+      ],
+      "cons": [
+        "No lift — a real drawback on the top floor",
+        "106 m² above target"
+      ],
+      "unknowns": []
+    },
+    "83f34cad-b2e8-454c-afd3-ec79909f8335": {
+      "objectID": "83f34cad-b2e8-454c-afd3-ec79909f8335",
+      "score": 52,
+      "summary": "Three-bed with lift just 500 m from line 1, but 159 m² is far over the brief.",
+      "pros": [
+        "≈500 m from M1 (Champs-Élysées)",
+        "3 bedrooms and a lift"
+      ],
+      "cons": [
+        "159 m² is roughly double the target",
+        "Only the 1st floor"
+      ],
+      "unknowns": [
+        "Balcony and floor type not listed"
+      ]
+    },
+    "773358bf-afd9-4baf-aa76-0b3458e586e7": {
+      "objectID": "773358bf-afd9-4baf-aa76-0b3458e586e7",
+      "score": 20,
+      "summary": "A 33 m² studio with lift, 1.7 km from line 1.",
+      "pros": [
+        "Lift in the building"
+      ],
+      "cons": [
+        "33 m² studio — no bedrooms",
+        "≈1.7 km from M1 (George V)"
+      ],
+      "unknowns": [
+        "Balcony and floor type unknown"
+      ]
+    },
+    "75191161-0703-4fd8-a687-61d7a1af1001": {
+      "objectID": "75191161-0703-4fd8-a687-61d7a1af1001",
+      "score": 56,
+      "summary": "A 53 m² one-bed with lift and parquet, only 500 m from line 1 — strong on location, light on size.",
+      "pros": [
+        "≈500 m from M1 (Champs-Élysées)",
+        "Lift and wooden floor confirmed"
+      ],
+      "cons": [
+        "Only 1 bedroom",
+        "53 m² under the 75 m² target"
+      ],
+      "unknowns": [
+        "Balcony not listed"
+      ]
+    },
+    "7380b170-415a-489b-8237-f0a51ebf75bf": {
+      "objectID": "7380b170-415a-489b-8237-f0a51ebf75bf",
+      "score": 18,
+      "summary": "A 26 m² studio with balcony but no lift on a high floor, 4 km from line 1.",
+      "pros": [
+        "Balcony",
+        "High 6th floor"
+      ],
+      "cons": [
+        "26 m² studio — no bedrooms",
+        "No lift",
+        "≈4 km from M1 (Bastille)"
+      ],
+      "unknowns": [
+        "Floor type unknown"
+      ]
+    },
+    "7311df84-20ea-4e1f-9d9a-b4bbc828baac": {
+      "objectID": "7311df84-20ea-4e1f-9d9a-b4bbc828baac",
+      "score": 44,
+      "summary": "A 60 m² two-bed without a lift, 3.2 km from line 1.",
+      "pros": [
+        "2 bedrooms"
+      ],
+      "cons": [
+        "No lift",
+        "≈3.2 km from M1 (F. Roosevelt)",
+        "60 m² under target"
+      ],
+      "unknowns": [
+        "Exact floor, balcony and floor type unknown"
+      ]
+    },
+    "6ddfa417-4bf4-434c-ae27-9e2e0de675ce": {
+      "objectID": "6ddfa417-4bf4-434c-ae27-9e2e0de675ce",
+      "score": 30,
+      "summary": "Small 33 m² one-bed with lift and parquet, 2.6 km from line 1.",
+      "pros": [
+        "Lift and wooden floor confirmed"
+      ],
+      "cons": [
+        "Only 33 m² and 1 bedroom",
+        "≈2.6 km from M1 (George V)"
+      ],
+      "unknowns": [
+        "Floor and balcony not listed"
+      ]
+    },
+    "6756cf1e-da8c-4620-ab91-cf80279979c4": {
+      "objectID": "6756cf1e-da8c-4620-ab91-cf80279979c4",
+      "score": 10,
+      "summary": "A 13 m² ground-floor cell — not a flat that fits the brief.",
+      "pros": [],
+      "cons": [
+        "13 m² is not habitable for this search"
+      ],
+      "unknowns": [
+        "Actual use of the space"
+      ]
+    },
+    "61bae5ec-b55c-4020-84d9-bea94f026763": {
+      "objectID": "61bae5ec-b55c-4020-84d9-bea94f026763",
+      "score": 9,
+      "summary": "An 11 m² unit, 3.3 km from line 1 — far too small to consider.",
+      "pros": [],
+      "cons": [
+        "11 m² — not a dwelling for the brief"
+      ],
+      "unknowns": [
+        "What the listing represents"
+      ]
+    },
+    "5e7417c5-0adb-4ca2-a496-1184780344ee": {
+      "objectID": "5e7417c5-0adb-4ca2-a496-1184780344ee",
+      "score": 40,
+      "summary": "A 46 m² one-bed with balcony and lift, but 3 km from line 1.",
+      "pros": [
+        "Balcony and lift confirmed",
+        "3rd floor"
+      ],
+      "cons": [
+        "Only 46 m² and 1 bedroom",
+        "≈3 km from M1 (Saint-Paul)"
+      ],
+      "unknowns": [
+        "Floor type not stated"
+      ]
+    },
+    "4ceeca8f-97a5-43c1-b689-0ba5bb3b777c": {
+      "objectID": "4ceeca8f-97a5-43c1-b689-0ba5bb3b777c",
+      "score": 44,
+      "summary": "Three-bed at 135 m² near line 1, but no lift and well over target size.",
+      "pros": [
+        "3 bedrooms",
+        "≈1.5 km from M1 (Palais Royal)"
+      ],
+      "cons": [
+        "135 m² far exceeds 75 m²",
+        "No lift"
+      ],
+      "unknowns": [
+        "Balcony and floor type not listed"
+      ]
+    },
+    "43571103-577f-4f9b-8ef6-f0fad493f071": {
+      "objectID": "43571103-577f-4f9b-8ef6-f0fad493f071",
+      "score": 38,
+      "summary": "A 30 m² one-bed very close to line 1 (~480 m) but small and lift-free.",
+      "pros": [
+        "≈480 m from M1 (Champs-Élysées)"
+      ],
+      "cons": [
+        "Only 30 m² and 1 bedroom",
+        "No lift"
+      ],
+      "unknowns": [
+        "Balcony and floor type unknown"
+      ]
+    },
+    "3e5fcd5e-1672-46c9-9622-34446541dc1d": {
+      "objectID": "3e5fcd5e-1672-46c9-9622-34446541dc1d",
+      "score": 48,
+      "summary": "A 54 m² two-bed with lift, but a distant 4.4 km from line 1.",
+      "pros": [
+        "2 bedrooms and a lift",
+        "2nd floor"
+      ],
+      "cons": [
+        "≈4.4 km from M1 (Hôtel de Ville)",
+        "54 m² under target"
+      ],
+      "unknowns": [
+        "Balcony and floor type not listed"
+      ]
+    },
+    "3da07803-30d8-4296-a6ef-a4f41611cac3": {
+      "objectID": "3da07803-30d8-4296-a6ef-a4f41611cac3",
+      "score": 18,
+      "summary": "A 25 m² studio with balcony and lift, 3.9 km from line 1.",
+      "pros": [
+        "Balcony and lift"
+      ],
+      "cons": [
+        "25 m² studio — no bedrooms",
+        "≈3.9 km from M1 (Argentine)"
+      ],
+      "unknowns": [
+        "Floor type unknown"
+      ]
+    },
+    "3a37154f-09bc-4e50-ae34-6c2d929b1cd3": {
+      "objectID": "3a37154f-09bc-4e50-ae34-6c2d929b1cd3",
+      "score": 55,
+      "summary": "Three-bed with lift on the 5th floor ~1.4 km from line 1, but 96 m² is over the brief.",
+      "pros": [
+        "3 bedrooms and a lift",
+        "5th floor",
+        "≈1.4 km from M1 (Concorde)"
+      ],
+      "cons": [
+        "96 m² above the 75 m² target"
+      ],
+      "unknowns": [
+        "Balcony and floor type not listed"
+      ]
+    },
+    "2eb895ea-2685-45be-a578-4cb4dc5cd6d8": {
+      "objectID": "2eb895ea-2685-45be-a578-4cb4dc5cd6d8",
+      "score": 40,
+      "summary": "Large four-bed with balcony and lift, but 212 m² and 3.6 km from line 1.",
+      "pros": [
+        "4 bedrooms, balcony and lift"
+      ],
+      "cons": [
+        "212 m² far above target",
+        "≈3.6 km from M1 (Les Sablons)"
+      ],
+      "unknowns": [
+        "Floor type not stated"
+      ]
+    },
+    "1b2827dd-5b03-4b35-aedf-5595e1b87ade": {
+      "objectID": "1b2827dd-5b03-4b35-aedf-5595e1b87ade",
+      "score": 42,
+      "summary": "Three-bed with lift near the top, but 167 m² and 2.2 km from line 1.",
+      "pros": [
+        "3 bedrooms and a lift",
+        "5th of 7 floors"
+      ],
+      "cons": [
+        "167 m² over double the target",
+        "≈2.2 km from M1 (Argentine)"
+      ],
+      "unknowns": [
+        "Balcony and floor type unknown"
+      ]
+    },
+    "198066c4-6686-4a2f-a42a-f3d296560db7": {
+      "objectID": "198066c4-6686-4a2f-a42a-f3d296560db7",
+      "score": 58,
+      "summary": "An 81 m² two-bed with lift, close to target size but 3 km from line 1.",
+      "pros": [
+        "2 bedrooms and a lift",
+        "81 m² near target",
+        "3rd floor"
+      ],
+      "cons": [
+        "≈3 km from M1 (Châtelet)"
+      ],
+      "unknowns": [
+        "Balcony and floor type not listed"
+      ]
+    },
+    "13fc5f69-47d1-49c7-9271-4446802cd40d": {
+      "objectID": "13fc5f69-47d1-49c7-9271-4446802cd40d",
+      "score": 42,
+      "summary": "A 39 m² one-bed with terrace and parquet near Nation, but small and lift unconfirmed.",
+      "pros": [
+        "Terrace and wooden floor",
+        "≈2 km from M1 (Nation)"
+      ],
+      "cons": [
+        "Only 39 m² and 1 bedroom"
+      ],
+      "unknowns": [
+        "Lift not confirmed"
+      ]
+    },
+    "125adff0-994f-4bb3-8858-eb750bf345ff": {
+      "objectID": "125adff0-994f-4bb3-8858-eb750bf345ff",
+      "score": 55,
+      "summary": "Top-floor one-bed with lift literally on Bastille (≈45 m from line 1) — unbeatable spot, but only 38 m².",
+      "pros": [
+        "≈45 m from M1 (Bastille) — exceptional",
+        "Top floor with lift"
+      ],
+      "cons": [
+        "Only 38 m² and 1 bedroom"
+      ],
+      "unknowns": [
+        "Balcony and floor type not stated"
+      ]
+    },
+    "0e9e8c10-cfc7-40dd-b7cf-7f5b806b7a82": {
+      "objectID": "0e9e8c10-cfc7-40dd-b7cf-7f5b806b7a82",
+      "score": 45,
+      "summary": "Four-bed with parquet, 500 m from line 1, but 185 m² and no lift.",
+      "pros": [
+        "≈500 m from M1 (Champs-Élysées)",
+        "4 bedrooms and wooden floor"
+      ],
+      "cons": [
+        "185 m² far over target",
+        "No lift"
+      ],
+      "unknowns": [
+        "Balcony not listed"
+      ]
+    },
+    "07c5be79-f094-4dde-8df3-2af9fd158f3d": {
+      "objectID": "07c5be79-f094-4dde-8df3-2af9fd158f3d",
+      "score": 26,
+      "summary": "Small 31 m² one-bed on the 4th floor, 3.5 km from line 1.",
+      "pros": [
+        "4th floor"
+      ],
+      "cons": [
+        "Only 31 m² and 1 bedroom",
+        "≈3.5 km from M1 (Palais Royal)"
+      ],
+      "unknowns": [
+        "Lift not confirmed",
+        "Balcony and floor type unknown"
+      ]
+    },
+    "04f9178a-fc6c-41d1-a8cf-4a543ced3994": {
+      "objectID": "04f9178a-fc6c-41d1-a8cf-4a543ced3994",
+      "score": 34,
+      "summary": "A 45 m² one-bed with a terrace, but ground floor, no lift and 2.1 km from line 1.",
+      "pros": [
+        "Terrace (outdoor space)"
+      ],
+      "cons": [
+        "Ground floor, no lift",
+        "45 m², 1 bedroom",
+        "≈2.1 km from M1 (Tuileries)"
+      ],
+      "unknowns": [
+        "Floor type not stated"
+      ]
+    },
+    "049f8a90-f993-4d93-8b6d-bc31a983327a": {
+      "objectID": "049f8a90-f993-4d93-8b6d-bc31a983327a",
+      "score": 30,
+      "summary": "A 48 m² ground-floor one-bed, no lift, 2.4 km from line 1.",
+      "pros": [
+        "Compact and likely affordable"
+      ],
+      "cons": [
+        "Ground floor, no lift",
+        "48 m², 1 bedroom",
+        "≈2.4 km from M1 (Châtelet)"
+      ],
+      "unknowns": [
+        "Balcony and floor type unknown"
+      ]
+    },
+    "02e4b917-a5da-4cdd-b943-cbe36ae81444": {
+      "objectID": "02e4b917-a5da-4cdd-b943-cbe36ae81444",
+      "score": 34,
+      "summary": "A 46 m² one-bed with balcony on the 5th floor, but no lift and far from line 1.",
+      "pros": [
+        "Balcony",
+        "5th floor"
+      ],
+      "cons": [
+        "No lift for a high floor",
+        "46 m², 1 bedroom",
+        "≈3.4 km from M1 (Châtelet)"
+      ],
+      "unknowns": [
+        "Floor type not stated"
+      ]
+    },
+    "d9c67532-30c5-4b32-bb18-cf64a3cc32ba": {
+      "objectID": "d9c67532-30c5-4b32-bb18-cf64a3cc32ba",
+      "score": 28,
+      "summary": "Small 34 m² one-bed on the 4th floor, no lift, 2.8 km from line 1.",
+      "pros": [
+        "4th floor"
+      ],
+      "cons": [
+        "34 m², 1 bedroom",
+        "No lift",
+        "≈2.8 km from M1 (Palais Royal)"
+      ],
+      "unknowns": [
+        "Balcony and floor type unknown"
+      ]
+    },
+    "cd612e08-d825-4a87-a8f6-cf4e5b88e12e": {
+      "objectID": "cd612e08-d825-4a87-a8f6-cf4e5b88e12e",
+      "score": 16,
+      "summary": "A 15 m² top-floor studio with lift and parquet — charming but far too small.",
+      "pros": [
+        "Top floor, lift and wooden floor"
+      ],
+      "cons": [
+        "15 m² studio — no bedrooms"
+      ],
+      "unknowns": [
+        "Balcony not listed"
+      ]
+    },
+    "cc01cb66-d108-434c-9d96-2d0cd2633fff": {
+      "objectID": "cc01cb66-d108-434c-9d96-2d0cd2633fff",
+      "score": 60,
+      "summary": "A 60 m² two-bed just 320 m from line 1, but ground floor with no lift.",
+      "pros": [
+        "≈320 m from M1 (Saint-Paul)",
+        "2 bedrooms"
+      ],
+      "cons": [
+        "Ground floor, no lift",
+        "60 m² under target"
+      ],
+      "unknowns": [
+        "Balcony and floor type not stated"
+      ]
+    },
+    "18fd37c1-49bb-46af-a2af-b5d9d245e3f8": {
+      "objectID": "18fd37c1-49bb-46af-a2af-b5d9d245e3f8",
+      "score": 44,
+      "summary": "A 38 m² one-bed near the top, ≈290 m from line 1 — great location, modest size.",
+      "pros": [
+        "≈290 m from M1 (Reuilly-Diderot)",
+        "3rd of 4 floors"
+      ],
+      "cons": [
+        "Only 38 m² and 1 bedroom",
+        "No lift"
+      ],
+      "unknowns": [
+        "Balcony and floor type unknown"
+      ]
+    },
+    "18a1825a-e2fd-4587-92bf-f5b67eed9216": {
+      "objectID": "18a1825a-e2fd-4587-92bf-f5b67eed9216",
+      "score": 66,
+      "summary": "Top-floor two-bed with lift ~1.2 km from line 1 — hits the top-floor-with-lift wish, a touch small.",
+      "pros": [
+        "2 bedrooms",
+        "Top floor with lift",
+        "≈1.2 km from M1 (Tuileries)"
+      ],
+      "cons": [
+        "60 m² under the 75 m² target"
+      ],
+      "unknowns": [
+        "Balcony and floor type not stated"
+      ]
+    },
+    "e6df1394-a729-4503-b342-a721972d160a": {
+      "objectID": "e6df1394-a729-4503-b342-a721972d160a",
+      "score": 36,
+      "summary": "A 47 m² flat on the 4th floor, 1.8 km from line 1; only one bedroom.",
+      "pros": [
+        "4th of 6 floors"
+      ],
+      "cons": [
+        "47 m², 1 bedroom",
+        "≈1.8 km from M1 (Tuileries)"
+      ],
+      "unknowns": [
+        "Lift not confirmed",
+        "Balcony and floor type unknown"
+      ]
+    },
+    "d2ab3a23-60cf-4d21-bdfb-a901ebc96a4c": {
+      "objectID": "d2ab3a23-60cf-4d21-bdfb-a901ebc96a4c",
+      "score": 44,
+      "summary": "Three-bed with balcony and lift near line 1, but a sprawling 194 m².",
+      "pros": [
+        "3 bedrooms, balcony and lift",
+        "≈1.4 km from M1 (Concorde)"
+      ],
+      "cons": [
+        "194 m² far over the 75 m² target"
+      ],
+      "unknowns": [
+        "Floor type not stated"
+      ]
+    },
+    "8f103f04-b20e-4fa2-a61d-7eed78988566": {
+      "objectID": "8f103f04-b20e-4fa2-a61d-7eed78988566",
+      "score": 56,
+      "summary": "On-target 72 m² with a balcony on the top floor, ~1.2 km from line 1 — but no lift and bedrooms unconfirmed.",
+      "pros": [
+        "72 m² matches the brief",
+        "Balcony and top (last) floor",
+        "≈1.2 km from M1 (F. Roosevelt)"
+      ],
+      "cons": [
+        "No lift on the top floor"
+      ],
+      "unknowns": [
+        "Bedroom count not listed (3 rooms — likely 2)",
+        "Floor type not stated"
+      ]
+    },
+    "ead7dba8-404e-40fc-a465-a208fe33bfb4": {
+      "objectID": "ead7dba8-404e-40fc-a465-a208fe33bfb4",
+      "score": 72,
+      "summary": "A 78 m² two-bed with lift on a high 6th floor, ~1.2 km from line 1 — close on every count.",
+      "pros": [
+        "78 m² matches the target",
+        "2 bedrooms and a lift",
+        "High 6th floor",
+        "≈1.2 km from M1 (Gare de Lyon)"
+      ],
+      "cons": [],
+      "unknowns": [
+        "Balcony and floor type not stated"
+      ]
+    },
+    "bdaa39af-a0b4-461c-bd42-fafd99919d1b": {
+      "objectID": "bdaa39af-a0b4-461c-bd42-fafd99919d1b",
+      "score": 50,
+      "summary": "A 57 m² flat with lift near the top, ~1.2 km from line 1; only one bedroom.",
+      "pros": [
+        "Lift, 6th of 7 floors",
+        "≈1.2 km from M1 (Gare de Lyon)"
+      ],
+      "cons": [
+        "1 bedroom",
+        "57 m² under target"
+      ],
+      "unknowns": [
+        "Balcony and floor type unknown"
+      ]
+    },
+    "a3e573aa-dc82-4d15-a298-b26f1b66df49": {
+      "objectID": "a3e573aa-dc82-4d15-a298-b26f1b66df49",
+      "score": 46,
+      "summary": "Three-bed with parquet at 97 m², but no lift and 2.4 km from line 1.",
+      "pros": [
+        "3 bedrooms and wooden floor"
+      ],
+      "cons": [
+        "No lift",
+        "97 m² over target",
+        "≈2.4 km from M1 (Châtelet)"
+      ],
+      "unknowns": [
+        "Balcony not listed"
+      ]
+    },
+    "52534134-e4b1-46f3-aab0-891425246b41": {
+      "objectID": "52534134-e4b1-46f3-aab0-891425246b41",
+      "score": 72,
+      "summary": "A 71 m² two-bed with lift and parquet, ~1.7 km from line 1 — strong all-round match.",
+      "pros": [
+        "71 m² close to target",
+        "2 bedrooms, lift and wooden floor",
+        "≈1.7 km from M1 (Tuileries)"
+      ],
+      "cons": [
+        "Only the 1st floor (not top)"
+      ],
+      "unknowns": [
+        "Balcony not listed"
+      ]
+    },
+    "37f37d6a-6d66-4bc4-a3ba-4d1aae947cef": {
+      "objectID": "37f37d6a-6d66-4bc4-a3ba-4d1aae947cef",
+      "score": 50,
+      "summary": "Three-bed with balcony and lift near the top, but 110 m² and 3.4 km from line 1.",
+      "pros": [
+        "3 bedrooms, balcony and lift",
+        "5th of 6 floors"
+      ],
+      "cons": [
+        "110 m² above target",
+        "≈3.4 km from M1 (Palais Royal)"
+      ],
+      "unknowns": [
+        "Floor type not stated"
+      ]
+    },
+    "25a28729-6eb4-4d4c-8e21-f0334c2e12e6": {
+      "objectID": "25a28729-6eb4-4d4c-8e21-f0334c2e12e6",
+      "score": 38,
+      "summary": "Huge five-bed with terrace, ~1.9 km from line 1, but 208 m² and no lift.",
+      "pros": [
+        "5 bedrooms and a terrace"
+      ],
+      "cons": [
+        "208 m² far beyond target",
+        "No lift"
+      ],
+      "unknowns": [
+        "Exact floor and floor type unknown"
+      ]
+    },
+    "1cbdceb4-a696-4e13-b9fa-09ced3fe6d6a": {
+      "objectID": "1cbdceb4-a696-4e13-b9fa-09ced3fe6d6a",
+      "score": 60,
+      "summary": "An 82 m² three-bed with balcony and lift, near target size but 3.4 km from line 1.",
+      "pros": [
+        "3 bedrooms, balcony and lift",
+        "82 m² close to target"
+      ],
+      "cons": [
+        "≈3.4 km from M1 (Châtelet)"
+      ],
+      "unknowns": [
+        "Floor type not stated"
+      ]
+    },
+    "7d519d69-bc61-477e-8c4f-b85cce3e7e8f": {
+      "objectID": "7d519d69-bc61-477e-8c4f-b85cce3e7e8f",
+      "score": 32,
+      "summary": "A 54 m² ground-floor one-bed, no lift, 1.5 km from line 1.",
+      "pros": [
+        "Central-ish position"
+      ],
+      "cons": [
+        "Ground floor, no lift",
+        "54 m², 1 bedroom",
+        "≈1.5 km from M1 (Porte de Vincennes)"
+      ],
+      "unknowns": [
+        "Balcony and floor type unknown"
+      ]
+    },
+    "64095493-d685-41d1-a92e-0a30ba29dcc9": {
+      "objectID": "64095493-d685-41d1-a92e-0a30ba29dcc9",
+      "score": 62,
+      "summary": "A 68 m² two-bed with balcony, ~1.9 km from line 1 — close on size, lift unconfirmed.",
+      "pros": [
+        "68 m² near target",
+        "2 bedrooms and a balcony",
+        "≈1.9 km from M1 (Gare de Lyon)"
+      ],
+      "cons": [
+        "Only the 1st floor"
+      ],
+      "unknowns": [
+        "Lift not confirmed",
+        "Floor type not stated"
+      ]
+    },
+    "2d3427c7-763f-4aa6-93ea-05e63938a222": {
+      "objectID": "2d3427c7-763f-4aa6-93ea-05e63938a222",
+      "score": 44,
+      "summary": "Four-bed with balcony on a high floor, but no lift, 96 m² and 3.4 km from line 1.",
+      "pros": [
+        "4 bedrooms and a balcony",
+        "High 6th floor"
+      ],
+      "cons": [
+        "No lift for the 6th floor",
+        "96 m² over target",
+        "≈3.4 km from M1 (Châtelet)"
+      ],
+      "unknowns": [
+        "Floor type not stated"
+      ]
+    },
+    "b04ab014-6e32-40e5-b60a-187479eb5ec8": {
+      "objectID": "b04ab014-6e32-40e5-b60a-187479eb5ec8",
+      "score": 50,
+      "summary": "A 100 m² two-bed with lift, but over target size and 2 km from line 1.",
+      "pros": [
+        "2 bedrooms and a lift"
+      ],
+      "cons": [
+        "100 m² above the 75 m² target",
+        "≈2 km from M1 (Champs-Élysées)"
+      ],
+      "unknowns": [
+        "Balcony and floor type not listed"
+      ]
+    },
+    "9a4361d8-c7c8-430b-911c-82b3e6da8a75": {
+      "objectID": "9a4361d8-c7c8-430b-911c-82b3e6da8a75",
+      "score": 70,
+      "summary": "Exactly 75 m² with 2 bedrooms near the top, ~1.4 km from line 1 — only the missing lift holds it back.",
+      "pros": [
+        "75 m² — exact size match",
+        "2 bedrooms",
+        "3rd of 4 floors — near top",
+        "≈1.4 km from M1 (Châtelet)"
+      ],
+      "cons": [
+        "No lift in the building"
+      ],
+      "unknowns": [
+        "Balcony and floor type not stated"
+      ]
+    },
+    "258cfca9-6a02-4f0b-8815-1730ed0af6c7": {
+      "objectID": "258cfca9-6a02-4f0b-8815-1730ed0af6c7",
+      "score": 48,
+      "summary": "Three-bed with lift ~1.2 km from line 1, but 183 m² is far over the brief.",
+      "pros": [
+        "3 bedrooms and a lift",
+        "≈1.2 km from M1 (Saint-Paul)"
+      ],
+      "cons": [
+        "183 m² far above target"
+      ],
+      "unknowns": [
+        "Balcony and floor type not listed"
+      ]
+    },
+    "28c81b42-5d9e-430d-8f6f-245afc9a1962": {
+      "objectID": "28c81b42-5d9e-430d-8f6f-245afc9a1962",
+      "score": 74,
+      "summary": "A 71 m² three-bed with lift and parquet, ~1.7 km from line 1 — a well-rounded match.",
+      "pros": [
+        "71 m² close to target",
+        "3 bedrooms, lift and wooden floor",
+        "≈1.7 km from M1 (Concorde)"
+      ],
+      "cons": [],
+      "unknowns": [
+        "Exact floor and balcony not listed"
+      ]
+    },
+    "fe40fc53-8b9b-49dd-a7a9-fb0c26052eda": {
+      "objectID": "fe40fc53-8b9b-49dd-a7a9-fb0c26052eda",
+      "score": 36,
+      "summary": "A 41 m² one-bed with balcony and lift, but a distant 4.3 km from line 1.",
+      "pros": [
+        "Balcony and lift",
+        "3rd floor"
+      ],
+      "cons": [
+        "41 m², 1 bedroom",
+        "≈4.3 km from M1 (Saint-Paul)"
+      ],
+      "unknowns": [
+        "Floor type not stated"
+      ]
+    },
+    "b1f4adff-dd7b-49b3-b776-66f1528a379f": {
+      "objectID": "b1f4adff-dd7b-49b3-b776-66f1528a379f",
+      "score": 60,
+      "summary": "A 71 m² two-bed with lift, close on size but 3.4 km from line 1.",
+      "pros": [
+        "71 m² near target",
+        "2 bedrooms and a lift"
+      ],
+      "cons": [
+        "≈3.4 km from M1 (Châtelet)",
+        "Only the 1st floor"
+      ],
+      "unknowns": [
+        "Balcony and floor type not stated"
+      ]
+    }
+  }
+}

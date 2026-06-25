@@ -4,6 +4,21 @@ All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/) and the
 project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.4.0] - 2026-06-25
+
+### Added
+- Express AI Scoring API (`server/`): `GET /api/health`, `GET /api/brief`, and
+  `GET /api/evaluations/:objectID`, with frozen mock evaluations and simulated
+  per-request latency.
+- Vite dev-server proxy from `/api` to the scoring service, plus `server` and
+  `dev:all` scripts.
+- `.env.example` template for the Algolia and Google Places keys.
+
+### Changed
+- Restructured the interview README to lead with the session agenda
+  (~75 min: build, detail-view prototype, open questions, candidate questions),
+  followed by the repo and AI Scoring details.
+
 ## [0.3.0] - 2026-06-25
 
 ### Added
