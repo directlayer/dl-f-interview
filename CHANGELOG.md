@@ -4,6 +4,17 @@ All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/) and the
 project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.5.0] - 2026-06-25
+
+### Changed
+- Require Algolia credentials via environment variables (`VITE_ALGOLIA_APP_ID`,
+  `VITE_ALGOLIA_SEARCH_KEY`); removed the hardcoded search-only fallback in
+  `SearchPage.tsx`. The app now fails fast if they are unset.
+
+### Security
+- Removed the search-only Algolia keys from the committed source and from
+  `.env.example`. The previously committed keys must be rotated in Algolia.
+
 ## [0.4.1] - 2026-06-25
 
 ### Changed

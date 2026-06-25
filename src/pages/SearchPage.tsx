@@ -29,11 +29,16 @@ import {
 } from "@/components/directlayer/FilterDrawer";
 import { Icons } from "@/components/directlayer/icons";
 
-// Search-only public key (safe to ship in the client bundle); overridable via env.
-const searchClient = liteClient(
-  import.meta.env.VITE_ALGOLIA_APP_ID ?? "1UA4N4LXU2",
-  import.meta.env.VITE_ALGOLIA_SEARCH_KEY ?? "REDACTED",
-);
+// Algolia search-only credentials come from the environment (.env.local — see
+// .env.example). No fallback: the app fails fast if they're missing.
+const ALGOLIA_APP_ID = import.meta.env.VITE_ALGOLIA_APP_ID;
+const ALGOLIA_SEARCH_KEY = import.meta.env.VITE_ALGOLIA_SEARCH_KEY;
+if (!ALGOLIA_APP_ID || !ALGOLIA_SEARCH_KEY) {
+  throw new Error(
+    "Missing Algolia credentials. Set VITE_ALGOLIA_APP_ID and VITE_ALGOLIA_SEARCH_KEY in .env.local (see .env.example).",
+  );
+}
+const searchClient = liteClient(ALGOLIA_APP_ID, ALGOLIA_SEARCH_KEY);
 const INDEX_NAME = "prod_units";
 
 const searchRouting: ComponentProps<typeof InstantSearch>["routing"] = {
